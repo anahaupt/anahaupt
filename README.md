@@ -1,5 +1,5 @@
 <h2>Hi 👋, I'm Ana Haupt</h2>
-<h3>Finance & Data Enthusiast | Business Intelligence Manager | Consultant</h3>
+<h3>Business Intelligence I Financial Data Analytics | FP&A</h3>
 
 💡 Passionate about the intersection of **Finance and Data**, I bring over 10 years of experience in **financial management, business intelligence, and strategic consulting**.  
 Currently, I work as a **Manager of Business Intelligence** at an American company, where I design and manage data-driven solutions to improve decision-making, optimize processes, and support credit and risk management.  
