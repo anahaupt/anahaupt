@@ -10,11 +10,10 @@ Currently, I work as a **Manager of Business Intelligence** at an American compa
 - Credit & Risk Management (credit scoring models, AR optimization, policy design)  
 - Consulting for SMEs, helping companies restructure operations and achieve sustainable growth  
 
-🌱 **Continuous Learner** – currently strengthening my technical skills in **SQL, R, Python** and expanding my knowledge in advanced data analytics and automation.  
+🌱 **Continuous Learner** – currently deeply focused on **AI automation**, designing and building my own workflows, skills and scheduled tasks with **Claude Cowork** and **Grok bots**. Since my focus is on the business side, I now work with **Python, SQL and R** with the support of AI. As an enthusiast, I also use **Claude Code**: I built my consulting firm's website, [ahassessoria.com.br](https://ahassessoria.com.br/), with it.
 
 🤝 I love collaborating on projects related to **data analysis, business strategy, and financial optimization**.  
 
-📂 Some of my projects are available [here](https://anahaupt.my.canva.site/)  
 📄 Learn more about my professional journey on [LinkedIn](https://www.linkedin.com/in/anahaupt/)  
 
 ✨ To me, finance is more than numbers—it’s a **tool for transformation**, enabling businesses to grow and thrive through the power of **data-driven decisions**.  
