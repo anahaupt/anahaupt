@@ -1,16 +1,16 @@
 <h2>Hi 👋, I'm Ana Haupt</h2>
 <h3>Business Intelligence I Financial Data Analytics | FP&A</h3>
 
-💡 Passionate about the intersection of **Finance and Data**, I bring over 10 years of experience in **financial management, business intelligence, and strategic consulting**.  
+💡 Passionate about the intersection of **Finance and Data**, I bring over 12 years of experience in **financial management, business intelligence, and strategic consulting**.  
 Currently, I work as a **Manager of Business Intelligence** at an American company, where I design and manage data-driven solutions to improve decision-making, optimize processes, and support credit and risk management.  
 
 🎯 My expertise includes:  
-- Business Intelligence & Data Analytics (Python, SQL, R, Excel, Google Sheets, BI Tools)  
-- Financial & Strategic Planning (FP&A, process improvement, profitability analysis)  
-- Credit & Risk Management (credit scoring models, AR optimization, policy design)  
+- Business Intelligence & Data Analytics  
+- Financial & Strategic Planning  
+- Credit & Risk Management  
 - Consulting for SMEs, helping companies restructure operations and achieve sustainable growth  
 
-🌱 **Continuous Learner** – currently deeply focused on **AI automation**, designing and building my own workflows, skills and scheduled tasks with **Claude Cowork** and **Grok bots**. Since my focus is on the business side, I now work with **Python, SQL and R** with the support of AI. As an enthusiast, I also use **Claude Code**: I built my consulting firm's website, [ahassessoria.com.br](https://ahassessoria.com.br/), with it.
+🌱 **Continuous Learner** – currently deeply focused on **AI automation**. I use **Claude Cowork** and **Grok bots** extensively in my day-to-day work, and I design and build all my own skills, routines and scheduled tasks, from recurring reports for AR, AP and chargebacks teams to audit reports and reconciliations. Since my focus is on the business side, I now work with **Python, SQL and R** with the support of AI. As an enthusiast, I also use **Claude Code**: I built my consulting firm's website, [ahassessoria.com.br](https://ahassessoria.com.br/), with it.
 
 🤝 I love collaborating on projects related to **data analysis, business strategy, and financial optimization**.  
 
