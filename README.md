@@ -10,7 +10,7 @@ Currently, I work as a **Manager of Business Intelligence** at an American compa
 - Credit & Risk Management  
 - Consulting for SMEs, helping companies restructure operations and achieve sustainable growth  
 
-🌱 **Continuous Learner** – currently deeply focused on **AI automation**. I use **Claude Cowork** and **Grok bots** extensively in my day-to-day work, and I design and build all my own skills, routines and scheduled tasks, from recurring reports for AR, AP and chargebacks teams to audit reports and reconciliations. Since my focus is on the business side, I now work with **Python, SQL and R** with the support of AI. As an enthusiast, I also use **Claude Code**: I built my consulting firm's website, [ahassessoria.com.br](https://ahassessoria.com.br/), with it.
+🌱 **Continuous Learner** – currently deeply focused on **AI automation**. I use **Claude Cowork** and **Grok bots** extensively in my day-to-day work, and I design and build all my own skills, routines and scheduled tasks, from recurring reports for AR, AP and chargebacks teams to audit reports and reconciliations. Since my focus is on the business side, I now work with **Python, SQL and R** with the support of AI.
 
 🤝 I love collaborating on projects related to **data analysis, business strategy, and financial optimization**.  
 
